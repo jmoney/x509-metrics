@@ -84,7 +84,7 @@ brews:
 
     folder: Formula
 
-    homepage: "https://jmoney.dev/x509-metrics"
+    homepage: "https://jmoney.monette.io/x509-metrics"
 
     description: "Reports tls certificate metrics"
 
@@ -130,7 +130,7 @@ brews:
 
     folder: Formula
 
-    homepage: "https://jmoney.dev/x509-metrics"
+    homepage: "https://jmoney.monette.io/x509-metrics"
 
     description: "Reports tls certificate metrics"
 

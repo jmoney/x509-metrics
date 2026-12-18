@@ -19,7 +19,7 @@ needs to be rotated.
 ```json
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jmoney.dev/x509-metrics/x509metrics.schema.json",
+  "$id": "https://jmoney.monette.io/x509-metrics/x509metrics.schema.json",
   "title": "X509Metrics",
   "description": "Certificate expiration metrics of a x509 certificate.",
   "type": "object",
